@@ -1,3 +1,4 @@
+ifneq ($(TARGET_PRODUCT),aospa_fogos)
 #
 # Copyright (C) 2008 The Android Open Source Project
 #
@@ -76,5 +77,7 @@ LOCAL_VENDOR_MODULE := true
 include $(BUILD_STATIC_LIBRARY)
 
 ########################
+
+endif
 
 endif
